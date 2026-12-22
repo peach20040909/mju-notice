@@ -1,0 +1,22 @@
+name,category,site_id,board_id,url,rss,total_posts,latest_post,priority
+일반공지,학교 전체,mjukr,141,https://www.mju.ac.kr/bbs/mjukr/141/artclList.do,Y,2176,2026-12-22,1
+학사공지,학교 전체,mjukr,143,https://www.mju.ac.kr/bbs/mjukr/143/artclList.do,Y,1231,2026-12-22,1
+장학/학자금공지,학교 전체,mjukr,145,https://www.mju.ac.kr/bbs/mjukr/145/artclList.do,Y,820,2026-12-21,1
+진로/취업/창업공지,학교 전체,mjukr,146,https://www.mju.ac.kr/bbs/mjukr/146/artclList.do,N,1827,2026-12-21,1
+학생활동공지,학교 전체,mjukr,853,https://www.mju.ac.kr/bbs/mjukr/853/artclList.do,Y,1352,2026-12-22,2
+대학혁신지원사업,사업단,innovation,56,https://www.mju.ac.kr/bbs/innovation/56/artclList.do,N,447,2026-12-22,1
+ABI-X 사업단,사업단,aict,1394,https://www.mju.ac.kr/bbs/aict/1394/artclList.do,Y,87,2026-12-15,1
+제약바이오융합 특성화사업단,사업단,biopharm,1446,https://www.mju.ac.kr/bbs/biopharm/1446/artclList.do,Y,56,2026-12-11,1
+교수학습센터,센터,ctl,792,https://www.mju.ac.kr/bbs/ctl/792/artclList.do,Y,215,2026-12-22,1
+창업교육센터,센터,startup,565,https://www.mju.ac.kr/bbs/startup/565/artclList.do,Y,31,2026-12-21,1
+융합교육지원센터,센터,cec,1561,https://www.mju.ac.kr/bbs/cec/1561/artclList.do,Y,16,2026-12-08,1
+공학교육혁신센터,센터,eng,1736,https://www.mju.ac.kr/bbs/eng/1736/artclList.do,Y,17,2026-12-18,2
+교육인증센터,센터,cap,974,https://www.mju.ac.kr/bbs/cap/974/artclList.do,Y,19,2026-08-12,3
+학생상담센터,센터,sangdam,663,https://www.mju.ac.kr/bbs/sangdam/663/artclList.do,Y,37,2026-10-15,2
+인권센터,센터,humanrights,1297,https://www.mju.ac.kr/bbs/humanrights/1297/artclList.do,Y,18,2026-09-02,3
+사회봉사단,센터,mjupsc,1431,https://www.mju.ac.kr/bbs/mjupsc/1431/artclList.do,Y,26,2026-12-14,2
+아너칼리지,대학·생활,honour,1751,https://www.mju.ac.kr/bbs/honour/1751/artclList.do,Y,280,2026-12-22,2
+생활관 공지,대학·생활,dorm,929,https://www.mju.ac.kr/bbs/dorm/929/artclList.do,Y,284,2026-12-18,2
+생활관 입퇴사,대학·생활,dorm,1185,https://www.mju.ac.kr/bbs/dorm/1185/artclList.do,Y,412,2026-12-17,3
+교직팀,대학·생활,teaching,1069,https://www.mju.ac.kr/bbs/teaching/1069/artclList.do,Y,124,2026-12-11,3
+산학협력단,센터,mjuresearch,1375,https://www.mju.ac.kr/bbs/mjuresearch/1375/artclList.do,Y,156,2026-12-14,3
